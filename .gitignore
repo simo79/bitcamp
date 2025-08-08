@@ -1,0 +1,18 @@
+# Cartelle da ignorare
+__pycache__/
+.env/
+node_modules/
+
+# File temporanei e di sistema
+*.pyc
+*.log
+*.tmp
+
+# File di configurazione specifici dell’IDE
+.vscode/
+.idea/
+
+# File di output
+dist/
+build/
+
